@@ -1,0 +1,728 @@
+@import url('https://fonts.googleapis.com/css2?family=Kdam+Thmor+Pro&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    transition: all 0.7s ease-in-out;
+}
+
+html {
+    scroll-behavior: smooth;
+    font-family: "Kdam Thmor Pro", sans-serif;
+}
+
+.cabecalho {
+    background-image: url("../assets/fundo-inicio.jpeg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.navbar {
+    display: flex;
+    justify-content: center;
+    height: 80px;
+    align-items: center;
+    color: white;
+    background-color: #212020;
+    position: fixed;
+    top: 1vw;
+    width: 35%;
+    align-self: center;
+    gap: 30px;
+    padding: 1rem;
+    border-radius: 2rem;
+    z-index: 1000;
+}
+
+.titulo-mobile {
+    color: #E4E4E4;
+    display: none;
+}
+
+.logo {
+    display: flex;
+}
+
+.logo img {
+    height: 1.9cm;
+}
+
+.navbar ul {
+    display: flex;
+    gap: 20px;
+}
+
+.navbar li {
+    list-style: none;
+}
+
+.nav-item {
+    font-size: 1.15rem;
+    text-decoration: none;
+    color: #E4E4E4;
+}
+
+.nav-item:hover {
+    text-decoration: underline;
+    color: #6a6a6a
+}
+
+.mobile-menu-icon {
+    display: none;
+}
+
+.mobile-menu {
+    display: none;
+}
+
+#Inicio {
+    display: flex;
+    flex-direction: column;
+    color: #E4E4E4;
+    text-align: center;
+}
+
+#Inicio h1 {
+    margin-top: 10vw;
+    font-size: 4vw;
+    margin-bottom: 0.5rem;
+}
+
+#Inicio h2 {
+    font-size: 2vw;
+    margin-bottom: 0.5rem;
+}
+
+#Inicio p {
+    font-size: 1.5vw;
+    margin-bottom: 2rem;
+}
+
+.inicio-button a {
+    text-decoration: none;
+    background-color: #E0B402;
+    color: #0F121A;
+    padding: 1rem;
+    margin-right: 28px;
+    font-size: 1rem;
+}
+
+.inicio-button a:hover {
+    text-decoration: underline;
+}
+
+main {
+    background-color: #0F121A;
+}
+
+#Laboratorio {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    height: auto;
+}
+
+#Laboratorio .page-title {
+    color: #0F121A;
+    background-color: #E4E4E4;
+    width: fit-content;
+    font-size: 1.5rem;
+    padding: 0.5rem;
+    margin-top: 4vw;
+    margin-left: 4vw;
+    margin-bottom: 2rem;
+    border-radius: 1rem;
+}
+
+.lab-content {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    align-items: center;
+    margin-left: 4vw;
+}
+
+.lab-img img {
+    height: 10cm;
+    grid-area: imagem
+}
+
+.lab-title .page-content {
+    font-size: 4rem;
+    color: #E4E4E4;
+    margin-bottom: 1rem;
+    grid-area: titulo
+}
+
+.lab-title p {
+    font-size: 2rem;
+    color: #E4E4E4;
+    margin-bottom: 2rem;
+}
+
+.lab-title a {
+    background-color: #E0B402;
+    color: #0F121A;
+    text-decoration: none;
+    font-size: 1.5rem;
+    padding: 1rem;
+    border-radius: 1.5rem;
+}
+
+.lab-title a:hover {
+    text-decoration: underline;
+}
+
+.lab-cards {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    margin-top: 4rem;
+}
+
+.card {
+    background-color: #E4E4E4;
+    margin-right: 30px;
+    padding: 1rem;
+    color: #0F121A;
+}
+
+.card img {
+    height: 2cm;
+}
+
+.card h4 {
+    font-size: 1.5rem;
+}
+
+.card p {
+    font-size: 1rem;
+}
+
+.card a {
+    color: #E0B402;
+}
+
+.card a:hover {
+    text-decoration: none;
+    color: #212020;
+}
+
+#Formularios {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+
+#Formularios .form-content {
+    font-size: 2rem;
+    color: #E4E4E4;
+    margin-bottom: 2rem;
+    margin-left: 4vw;
+}
+
+#Formularios a {
+    background-color: #E0B402;
+    color: #0F121A;
+    text-decoration: none;
+    font-size: 1.5rem;
+    padding: 1rem;
+    border-radius: 1.5rem;
+    width: fit-content;
+    margin-left: 4vw;
+}
+
+#Formularios a:hover {
+    text-decoration: underline;
+}
+
+#Formularios .form-title {
+    color: #E4E4E4;
+    font-size: 4rem;
+    margin-top: 4vw;
+    margin-left: 4vw;
+}
+
+#Formularios .forms-cards {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+}
+
+#Formularios .title-cards {
+    font-size: 3rem;
+    color: #E4E4E4;
+    margin-top: 2vw;
+    margin-bottom: 1rem;
+    text-align: center;
+}
+
+.card1 .icon-card {
+    height: 2cm;
+}
+
+.card1 {
+    background-color: #E4E4E4;
+    margin-right: 30px;
+    text-align: left;
+    padding: 1rem;
+    color: #0F121A;
+    margin-left: 4vw;
+}
+
+#Formularios .card-title {
+    font-size: 1.5rem;
+}
+
+.card1 .card-content {
+    font-size: 1rem;
+    color: #0F121A;
+}
+
+#Forms {
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+}
+
+#Forms .forms-title {
+    color: #E4E4E4;
+    display: flex;
+    justify-content: center;
+    font-size: 4rem;
+    margin-top: 4vw;
+    margin-bottom: 1rem;
+}
+
+#Forms .forms-text {
+    font-size: 2rem;
+    color: #E4E4E4;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.forms-cards-content {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    width: 75%;
+    align-self: center;
+    gap: 4rem;
+}
+
+.card2 form {
+    display: flex;
+    flex-direction: column;
+}
+
+.card2 {
+    background-color: #E4E4E4;
+    padding: 1rem;
+}
+
+.card2 .forms-title-subscribe {
+    font-size: 2rem;
+    color: #0F121A;
+    text-align: center;
+}
+
+.card2 .forms-text-subscribe {
+    font-size: 1.5rem;
+    color: #0F121A;
+    text-align: center;
+    margin-bottom: 1rem;
+}
+
+.card2 label {
+    font-size: 1.5rem;
+    margin-bottom: 0.5rem;
+    color: #0F121A;
+}
+
+.card2 input {
+    font-size: 1rem;
+    padding: 1rem;
+    border: none;
+    margin-bottom: 1rem;
+}
+
+.card2 button {
+    border: none;
+    background-color: #E0B402;
+    color: #0F121A;
+    padding: 1rem;
+    font-size: 1.5rem;
+    cursor: pointer;
+}
+
+.card2 button:hover {
+    text-decoration: underline;;
+}
+
+#Saudacao {
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    width: 100%;
+}
+
+.saudacao-title {
+    font-size: 4rem;
+    margin-top: 4vw;
+    margin-left: 4vw;
+    color: #E4E4E4;
+    margin-bottom: 1rem;
+}
+
+.saudacao-text {
+    font-size: 2rem;
+    margin-left: 4vw;
+    color: #E4E4E4;
+    margin-bottom: 2rem;
+}
+
+.saudacao-cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    width: 60%;
+    align-self: center;
+    gap: 5rem;
+}
+
+.card3 {
+    background-color: #E4E4E4;
+    padding: 1rem;
+    text-align: center;
+}
+
+.card3 .saudacao-title-card {
+    font-size: 2rem;
+    color: #0F121A;
+    margin-bottom: 0.5rem;
+    text-align: center;
+}
+
+.card3 .saudacao-text-card {
+    font-size: 1.5rem;
+    text-align: center;
+    margin-bottom: 1rem;
+}
+
+.card3 button {
+    border: none;
+    background-color: #E0B402;
+    color: #0F121A;
+    padding: 1rem;
+    font-size: 1.25rem;
+    cursor: pointer;
+}
+
+.card3 button:hover {
+    text-decoration: underline;
+}
+
+#Color {
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+}
+
+#Color .color-title {
+    font-size: 4rem;
+    margin-top: 4vw;
+    margin-left: 4vw;
+    margin-bottom: 1rem;
+    color: #E4E4E4;
+}
+
+#Color .color-text {
+    font-size: 2rem;
+    color: #E4E4E4;
+    margin-left: 4vw;
+    margin-bottom: 3rem;
+}
+
+.color-square {
+    display: flex;
+    justify-content: center;
+    gap: 5rem;
+}
+
+.square-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.square-item .square1 {
+    background-color: white;;
+    height: 200px;
+    width: 200px;
+    border: none;
+    margin-bottom: 2rem;
+}
+
+.square-item .square2 {
+    background-color: white;;
+    height: 200px;
+    width: 200px;
+    border: none;
+    margin-bottom: 2rem;
+}
+
+.square-item .square3 {
+    background-color: white;;
+    height: 200px;
+    width: 200px;
+    border: none;
+    margin-bottom: 2rem;
+}
+
+.square-item button {
+    border: none;
+    background-color: #E0B402;
+    color: #0F121A;
+    font-size: 1.25rem;
+    padding: 1rem;
+    cursor: pointer;    
+}
+
+.square-item button:hover {
+    text-decoration: underline;
+}
+
+#Fontes {
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+}
+
+#Fontes .fontes-title {
+    margin-top: 4vw;
+    margin-bottom: 1rem;
+    margin-left: 4vw;
+    font-size: 4rem;
+    color: #E4E4E4;
+}
+
+#Fontes .fontes-text {
+    margin-left: 4vw;
+    font-size: 2rem;
+    color: #E4E4E4;
+    margin-bottom: 3rem;
+}
+
+.fontes-cards {
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    align-self: center;
+    text-align: center;
+    gap: 8rem;
+}
+
+.fonte-card .fonte-title-card {
+    font-size: 3rem;
+    color: #E4E4E4;
+    margin-bottom: 2rem;
+}
+
+.fonte-card button {
+    border: none;
+    background-color: #E0B402;
+    color: #0F121A;
+    padding: 1rem;
+    font-size: 1.5rem;
+    cursor: pointer;
+}
+
+.fonte-card button:hover {
+    text-decoration: underline;
+}
+
+#Projetos {
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+}
+
+#Projetos .projetos-title {
+    font-size: 4rem;
+    color: #E4E4E4;
+    margin-left: 4vw;
+    margin-bottom: 1rem;
+    margin-top: 2vw;
+}
+
+#Projetos .projetos-text {
+    font-size: 2rem;
+    color: #E4E4E4;
+    margin-left: 4vw;
+    margin-bottom: 1.5rem;
+}
+
+#Projetos .projetos-cards-title {
+    text-align: center;
+    font-size: 2.5rem;
+    color: #E4E4E4;
+    margin-bottom: 2rem;
+}
+
+#Projetos a {
+    background-color: #E0B402;
+    color: #0F121A;
+    text-decoration: none;
+    font-size: 1.5rem;
+    padding: 1rem;
+    border-radius: 1.5rem;
+    width: fit-content;
+    margin-left: 4vw;
+    margin-bottom: 2rem;
+}
+
+#Projetos a:hover {
+    text-decoration: underline;
+}
+
+.projetos-cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    align-items: center;
+    text-align: center;
+    align-self: center;
+    gap: 4rem;
+}
+
+.card4 {
+    background-color: #E4E4E4;
+    width: fit-content;
+    padding: 1rem;
+}
+
+.card4 .card-title-projetos {
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+    color: #0F121A;
+}
+
+.card4 img {
+    height: 5cm;
+    margin-bottom: .5rem;
+}
+
+.card4 .card-title-text {
+    font-size: 1.25rem;
+    color: #0F121A;
+}
+
+#Portfolio {
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+}
+
+#Portfolio .portfolio-title {
+    font-size: 4rem;
+    color: #E4E4E4;
+    text-align: center;
+    margin-top: 3vw;
+    margin-bottom: 5rem;
+}
+
+.portfolio-projetos-cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    align-self: center;
+    text-align: center;
+    gap: 4rem;
+}
+
+.card-portfolio {
+    background-color: #E4E4E4;
+    width: fit-content;
+    padding: 1rem;
+}
+
+.card-portfolio img {
+    height: 4cm;
+    margin-bottom: .5rem;
+}
+
+.card-portfolio .portfolio-title-card {
+    font-size: 1.5rem;
+    color: #0F121A;
+    margin-bottom: 1rem;
+}
+
+.card-portfolio .portfolio-list {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.card-portfolio .portfolio-item {
+    list-style: none;
+    color: #E4E4E4;
+    background-color: #212020;
+    padding: .5rem;
+    font-size: 1.25rem;
+    border-radius: 1rem;
+    letter-spacing: 2px;
+    margin-bottom: 2rem;
+}
+
+.card-portfolio a {
+    background-color: #E0B402;
+    color: #0F121A;
+    text-decoration: none;
+    font-size: 1.25rem;
+    padding: .5rem;
+    width: fit-content;
+}
+
+.card-portfolio a:hover {
+    text-decoration: underline;
+}
+
+#Sobre {
+    display: flex;
+    justify-content: center;
+    height: 80vh;
+    margin-left: 4vw;
+    gap: 8vw;
+}
+
+#Sobre .sobre-title {
+    font-size: 4rem;
+    color: #E4E4E4;
+    margin-bottom: 1rem;
+}
+
+#Sobre .sobre-text {
+    font-size: 2rem;
+    color: #E4E4E4;
+    margin-bottom: 2rem;
+}
+
+#Sobre .sobre-img img {
+    height: 12cm;
+    box-shadow: 4px 4px 2px rgb(255, 255, 255);
+    border-radius: 1rem;
+}
+
+#Sobre a {
+    background-color: #E0B402;
+    color: #0F121A;
+    text-decoration: none;
+    font-size: 1.25rem;
+    padding: 1rem;
+    border-radius: 1rem;
+    margin-right: 28px;
+}
+
+#Sobre a:hover {
+    text-decoration: underline;
+}

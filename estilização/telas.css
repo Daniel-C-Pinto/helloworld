@@ -1,0 +1,670 @@
+@media screen and (max-width: 480px) {
+    .navbar {
+        width: 75%;
+    }
+
+    .navbar ul {
+        display: none;
+    }
+
+    .logo img {
+        height: 1.5cm;
+    }
+
+    .titulo-mobile {
+        font-size: 12px;
+        display: block;
+    }
+
+    .mobile-menu-icon {
+        display: block;
+    }
+
+    .mobile-menu-icon button {
+        background-color: transparent;
+        border: none;
+        cursor: pointer;
+    }
+
+    #Inicio h1 {
+        margin-top: 9rem;
+        font-size: 3.5rem;
+    }
+
+    #Inicio h2 {
+        font-size: 2rem;
+    }
+
+    #Inicio p {
+        font-size: 1.15rem;
+    }
+
+    .inicio-button {
+        display: flex;
+        flex-direction: column;
+        align-self: center;
+        gap: 20px;
+        padding: 5px 5px;
+    }
+
+    .inicio-button a {
+        font-size: 1.10rem;
+        width: 100%;
+    }
+
+    .inicio-button a:hover {
+        text-decoration: none;
+    }
+
+    #Laboratorio {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        height: auto;
+    }
+
+    #Laboratorio .page-title {
+        margin-left: 1rem;
+        margin-top: 2rem;
+        margin-bottom: 1rem;
+        font-size: 1.25rem;
+    }
+
+    .lab-title .page-content {
+        font-size: 2.25rem;
+    }
+
+    .lab-title p {
+        font-size: 1.25rem;
+    }
+
+    .lab-img img {
+        height: 4cm;
+        margin-top: 3rem;
+        margin-bottom: 1rem;
+    }
+
+    .lab-title a {
+        font-size: 1.25rem;
+    }
+
+    .lab-content {
+        display: flex;
+        flex-direction: column;
+        align-items: start;
+    }
+
+    .lab-cards {
+        display: grid;
+        grid-template-columns: 1fr;
+        width: 100%;
+        margin-top: 2rem;
+        gap: 1rem;
+    }
+
+    .card h4 {
+        margin-bottom: 0.5rem;
+    }
+
+    .card p {
+        margin-bottom: 0.5rem;
+    }
+
+    .card a {
+        font-size: 1.10rem;
+        padding: 5px 5px;
+    }
+
+    #Formularios {
+        display: flex;
+        flex-direction: column;
+        height: auto;
+        width: 100%;
+    }
+
+    #Formularios .form-title {
+        font-size: 2.25rem;
+        margin-top: 2rem;
+        margin-bottom: .5rem;
+    }
+
+    #Formularios .form-content {
+        font-size: 1.25rem;
+    }
+
+    #Formularios a {
+        font-size: 1.10rem;
+    }
+
+    #Formularios .title-cards {
+        font-size: 1.5rem;
+        text-align: left;
+        margin-left: 1rem;
+        margin-top: 1.5rem;
+    }
+
+    #Formularios .forms-cards {
+        display: grid;
+        grid-template-columns: 1fr;
+        width: 100%;
+        gap: 1rem;
+    }
+
+    #Forms {
+        display: flex;
+        flex-direction: column;
+        height: auto;
+    }
+
+    #Forms .forms-title {
+        font-size: 2.25rem;
+        display: block;
+        text-align: left;
+        margin-left: 1rem;
+        margin-bottom: .5rem;
+        margin-top: 3rem;
+    }
+
+    #Forms .forms-text {
+        font-size: 1.25rem;
+        display: block;
+        text-align: left;
+        margin-left: 1rem;
+    }
+
+    .forms-cards-content {
+        display: grid;
+        grid-template-columns: 1fr;
+        width: 90%;
+        gap: 1rem;
+    }
+
+    #Saudacao {
+        display: flex;
+        flex-direction: column;
+        height: auto;
+        width: 100%;
+    }
+
+    .saudacao-title {
+        font-size: 2.25rem;
+        margin-left: 1rem;
+        margin-top: 3rem;
+        margin-bottom: 0.5rem;
+    }
+
+    .saudacao-text {
+        font-size: 1.15rem;
+        margin-left: 1rem;
+    }
+
+    .saudacao-cards {
+        display: grid;
+        grid-template-columns: 1fr;
+        width: 90%;
+        gap: 1rem;
+    }
+
+    .card3 button:hover {
+        text-decoration: none;
+    }
+
+    #Color {
+        display: flex;
+        flex-direction: column;
+        height: auto;
+        width: 100%;
+    }
+
+    #Color .color-title {
+        font-size: 2.25rem;
+        margin-left: 1rem;
+        margin-bottom: .5rem;
+        margin-top: 3rem;
+    }
+
+    #Color .color-text {
+        font-size: 1.25rem;
+        margin-left: 1rem;
+        margin-bottom: 3rem;
+    }
+
+    .color-square {
+        display: flex;
+        flex-direction: column;
+    }
+
+    #Fontes {
+        display: flex;
+        flex-direction: column;
+        height: auto;
+        width: 100%;
+    }
+
+    #Fontes .fontes-title {
+        font-size: 2.22rem;
+        margin-top: 3rem;
+        margin-left: 1rem;
+        margin-bottom: .5rem;
+    }
+
+    #Fontes .fontes-text {
+        font-size: 1.22rem;
+    }
+
+    .fontes-cards {
+        display: grid;
+        grid-template-columns: 1fr;
+    }
+
+    #Projetos {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        height: auto;
+    }
+
+    #Projetos .projetos-title {
+        font-size: 2.25rem;
+        margin-left: 1rem;
+        margin-top: 3rem;
+        margin-bottom: .5rem;
+    }
+
+    #Projetos .projetos-text {
+        font-size: 1.15rem;
+        margin-left: 1rem;
+        margin-bottom: 1.5rem;
+    }
+
+    #Projetos a {
+        font-size: 1.25rem;
+    }
+
+    #Projetos a:hover {
+        text-decoration: none;
+    }
+
+    #Projetos .projetos-cards-title {
+        font-size: 1.5rem;
+        text-align: start;
+        margin-left: 1rem;
+    }
+
+    .projetos-cards {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 1rem;
+        padding: 1rem;
+    }
+
+    .card4 {
+       text-align: center;
+       width: 100%;
+    }
+
+    #Portfolio {
+        height: auto;
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+    }
+
+    #Portfolio .portfolio-title {
+        font-size: 2.25rem;
+        margin-left: 1rem;
+        margin-top: 3rem;
+        text-align: left;
+    }
+
+    .portfolio-projetos-cards {
+        display: flex;
+        flex-direction: column;
+        align-self: center;
+        align-items: center;
+    }
+
+    .card-portfolio {
+        width: 100%;
+    }
+
+    #Sobre {
+        display: flex;
+        flex-direction: column;
+        height: auto;
+        width: 100%;
+        margin-left: 0;
+    }
+
+    #Sobre .sobre-title {
+        font-size: 2.25rem;
+        margin-top: 3rem;
+        margin-bottom: .5rem;
+        margin-left: 1rem;
+    }
+
+    #Sobre .sobre-text {
+        font-size: 1rem;
+        margin-left: 1rem;
+    }
+
+    #Sobre a {
+        display: grid;
+        text-align: center;
+        margin-bottom: 1rem;
+        margin-left: 1rem;
+    }
+
+    #Sobre a:hover {
+        text-decoration: none;
+    }
+
+    .sobre-img {
+        display: flex;
+        justify-content: center;
+        margin-left: 0;
+    }
+
+    #Sobre .sobre-img img {
+        height: 10cm;
+        margin-left: 0;
+        margin-bottom: 3rem;
+    }
+
+}
+
+@media screen and (max-width: 956px) and (orientation: landscape) {
+    .navbar {
+        width: 50%;;
+    }
+    
+    .navbar ul {
+        display: none;
+    }
+
+    .titulo-mobile {
+        display: block;
+        font-size: 14px;
+    }
+
+    .mobile-menu-icon {
+        display: block;
+    }
+
+    .mobile-menu-icon button {
+        background-color: transparent;
+        border: none;
+        cursor: pointer;
+    }
+
+    #Inicio h1 {
+        font-size: 2rem;
+        margin-top: 6.5rem;
+    }
+
+    #Inicio h2 {
+        font-size: 1.5rem;
+    }
+
+    #Inicio p {
+        font-size: 1rem;
+    }
+
+    .inicio-button a {
+        margin-right: 10px;
+        font-size: 15px;
+    }
+
+    #Laboratorio {
+        display: flex;
+        flex-direction: column;
+        height: auto;
+        width: 100%;
+    }
+
+    #Laboratorio .page-title {
+        font-size: 16px;
+    }
+
+    .lab-content {
+        display: flex;
+        flex-direction: column;
+        align-items: start;
+    }
+
+    .lab-img img {
+        height: 4cm;
+        margin-top: 2rem;
+        margin-bottom: 2rem;
+    }
+
+    .lab-title .page-content {
+        font-size: 2.5rem;
+        margin-bottom: .5rem;
+    }
+
+    .lab-title p {
+        font-size: 1.5rem;
+    }
+
+    .lab-title a {
+        font-size: 1rem;
+    }
+
+    .lab-cards {
+        display: grid;
+        grid-template-columns: repeat(2,1fr);
+        gap: 1rem;
+        width: 100%;
+    }
+
+    #Formularios {
+        display: flex;
+        flex-direction: column;
+        height: auto;
+        width: 100%;
+    }
+
+    #Formularios .form-title {
+        font-size: 2.5rem;
+        margin-top: 2rem;
+    }
+
+    #Formularios .form-content {
+        font-size: 1.5rem;
+        margin-bottom: 1rem;
+    }
+
+    #Formularios a {
+        font-size: 1rem;
+    }
+
+    #Formularios .title-cards {
+        font-size: 2rem;
+    }
+
+    #Forms {
+        display: flex;
+        flex-direction: column;
+        height: auto;
+        width: 100%;
+    }
+
+    #Forms .forms-title {
+        font-size: 2.5rem;
+        margin-top: 2rem;
+        margin-bottom: .5rem;
+    }
+
+    #Forms .forms-text {
+        font-size: 1.5rem;
+    }
+
+    .forms-cards-content {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+
+    #Saudacao {
+        display: flex;
+        flex-direction: column;
+        height: auto;
+        width: 100%;
+    }
+
+    .saudacao-title {
+        font-size: 2.5rem;
+        margin-top: 3rem;
+        margin-bottom: .5rem;
+    }
+
+    .saudacao-text {
+        font-size: 1.5rem;
+    }
+
+    .saudacao-cards {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+
+    #Color {
+        display: flex;
+        flex-direction: column;
+        height: auto;
+        width: 100%;
+    }
+
+    #Color .color-title {
+        font-size: 2.5rem;
+        margin-top: 3rem;
+        margin-bottom: .5rem;
+    }
+
+    #Color .color-text {
+        font-size: 1.5rem;
+    }
+
+    .color-square {
+        display: flex;
+        flex-direction: column;
+    }
+
+    #Fontes {
+        display: flex;
+        flex-direction: column;
+        height: auto;
+        width: 100%;
+    }
+
+    #Fontes .fontes-title {
+        font-size: 2.5rem;
+        margin-top: 3rem;
+        margin-bottom: .5rem;
+    }
+
+    #Fontes .fontes-text {
+        font-size: 1.5rem;
+    }
+
+    .fonte-card .fonte-title-card {
+        font-size: 2rem;
+    }
+
+    .fonte-card button {
+        font-size: 1rem;
+    }
+
+    #Projetos {
+        display: flex;
+        flex-direction: column;
+        height: auto;
+        width: 100%;
+    }
+
+    #Projetos .projetos-title {
+        font-size: 2.5rem;
+        margin-top: 3rem;
+        margin-bottom: .5rem;
+    }
+
+    #Projetos .projetos-text {
+        font-size: 1.5rem;
+    }
+
+    #Projetos a {
+        font-size: 1rem;
+    }
+
+    #Projetos .projetos-cards-title {
+        font-size: 2rem;
+    }
+
+    .projetos-cards {
+        display: grid;
+        grid-template-columns: 1fr;
+        align-items: center;
+        align-self: center;
+        text-align: center;
+    }
+
+    .card4 {
+        width: 100%;
+    }
+
+    #Portfolio {
+        display: flex;
+        flex-direction: column;
+        height: auto;
+        width: 100%;
+    }
+
+    #Portfolio .portfolio-title {
+        font-size: 2.5rem;
+        margin-top: 3rem;
+        margin-bottom: 3rem;
+    }
+
+    .portfolio-projetos-cards {
+        display: grid;
+        grid-template-columns: 1fr;
+        align-items: center;
+        align-self: center;
+    }
+
+    .card-portfolio {
+        width: 100%
+    }
+
+    #Sobre {
+        display: flex;
+        flex-direction: column;
+        height: auto;
+        width: 100%;
+    }
+
+    #Sobre .sobre-title {
+        font-size: 2.5rem;
+        margin-top: 3rem;
+        margin-bottom: .5rem;
+    }
+
+    #Sobre .sobre-text {
+        font-size: 1.5rem;
+    }
+
+    #Sobre a {
+        font-size: 1rem;
+        margin-right: 10px;
+    }
+
+    #Sobre .sobre-img {
+        text-align: center;
+    }
+
+    .sobre-img img {
+        height: 8cm;
+        margin-bottom: 2rem;
+    }
+}
